@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+langchain
+langchain-text-splitters
+PyMuPDF
+python-docx
+python-pptx
+streamlit
